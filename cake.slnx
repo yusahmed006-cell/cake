@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cake/cake.vcxproj" Id="7160dd4b-a191-4908-8468-c4ee1bfe2f0b" />
+</Solution>
